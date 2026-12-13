@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — HushVault</title>
+  <style>
+    :root { --bg: #050608; --surface: #12151e; --gold: #e8cd9a; --text: #f3f5f8; --muted: #98a0ae; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.75; padding: 40px 20px 80px;
+    }
+    .doc { max-width: 780px; margin: 0 auto; background: var(--surface); border: 1px solid rgba(232,205,154,0.18); border-radius: 22px; padding: 36px 30px; }
+    h1 { font-size: 28px; color: var(--gold); margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 26px; }
+    h2 { font-size: 18px; color: var(--gold); margin: 24px 0 8px; }
+    p, li { color: #d7dce5; font-size: 15px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <article class="doc">
+    <h1>HushVault Privacy Policy</h1>
+    <div class="meta">Effective Date: December 13, 2026 · Zero Data Collection · 100% On-Device Offline</div>
+
+    <p><strong>HushVault</strong> ("we", "our", or "the App") is engineered from the ground up as a 100% offline, privacy-first voice recorder and encrypted local voice vault. We do <strong>not</strong> operate any user database, analytics server, ad network, or cloud audio storage.</p>
+
+    <h2>1. Data We Do NOT Collect</h2>
+    <ul>
+      <li><strong>No Audio Uploads:</strong> All voice recordings (<code>.m4a</code>), highlight bookmarks, and local metadata remain exclusively inside your iPhone's encrypted app sandbox and are excluded from iCloud/iTunes cloud backups.</li>
+      <li><strong>100% On-Device Speech Recognition:</strong> Transcription strictly enforces Apple's <code>requiresOnDeviceRecognition = true</code> API. No audio is ever transmitted to external AI servers or third-party cloud APIs.</li>
+      <li><strong>No Accounts, Tracking, or Ads:</strong> HushVault does not require sign-in, does not collect personal identifiers, IP addresses, device fingerprints, or behavioral telemetry, and contains zero third-party SDKs.</li>
+    </ul>
+
+    <h2>2. System Permissions Used Locally</h2>
+    <ul>
+      <li><strong>Microphone:</strong> Used solely when you initiate audio recording.</li>
+      <li><strong>Speech Recognition:</strong> Used solely on-device to convert your saved voice recordings into searchable local text transcripts when requested.</li>
+      <li><strong>Face ID / Biometrics:</strong> Handled exclusively by iOS LocalAuthentication hardware (Secure Enclave) to unlock your Private Voice Vault. Biometric data never leaves your device and is inaccessible to the App.</li>
+    </ul>
+
+    <h2>3. In-App Purchases</h2>
+    <p>All subscriptions and lifetime purchases are processed securely by Apple via StoreKit 2. We never receive or store your credit card or Apple ID credentials. Subscriptions can be managed or cancelled anytime in your iPhone Settings → Apple Account → Subscriptions.</p>
+
+    <h2>4. Data Deletion</h2>
+    <p>Because all recordings and transcripts exist strictly on your device, deleting any recording inside HushVault or uninstalling the App permanently erases all stored audio and text data.</p>
+
+    <h2>5. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:stealthstudio.support@gmail.com">stealthstudio.support@gmail.com</a> or visit <a href="./index.html">HushVault Support</a>.</p>
+  </article>
+</body>
+</html>

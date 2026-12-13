@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HushVault — 0-Nit Blackout Voice Recorder &amp; 100% Offline AI Vault</title>
+  <meta name="description" content="Record clear meetings, lectures, and private voice notes with a true 0-nit pure black OLED screen, lock-screen background recording, 100% on-device offline AI transcription, Skip Silence playback, and a Face ID Dual-Passcode Voice Vault." />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="apple-touch-icon" type="image/png" href="./assets/icon.png" />
+  <style>
+    :root {
+      --bg: #050608;
+      --surface: #12151e;
+      --surface-hi: #1b202e;
+      --gold: #d9b882;
+      --gold-hi: #f2d8a7;
+      --text: #f3f5f8;
+      --muted: #8f96a4;
+      --border: rgba(217, 184, 130, 0.22);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      background: radial-gradient(circle at 50% -10%, rgba(28, 51, 84, 0.34), var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      background: rgba(5, 6, 8, 0.82);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav {
+      max-width: 1040px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 18px; }
+    .brand img { width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--border); }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: var(--gold-hi); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 56px 20px 80px; }
+    .hero { text-align: center; max-width: 760px; margin: 0 auto 56px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(217,184,130,0.09);
+      color: var(--gold-hi); font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 52px); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #fff1cf, #d9b882, #a88349);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p { color: var(--muted); font-size: 17px; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 52px; }
+    .card {
+      background: var(--surface); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px; padding: 24px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: var(--gold-hi); }
+    .card p { font-size: 14px; color: var(--muted); }
+    .support {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .support h2 { font-size: 20px; margin-bottom: 6px; }
+    .support p { color: var(--muted); font-size: 14px; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 999px;
+      background: linear-gradient(135deg, #f2d8a7, #c9a165); color: #050608;
+      font-weight: 700; font-size: 14px; text-decoration: none;
+    }
+    footer {
+      text-align: center; color: var(--muted); font-size: 13px; padding: 28px 20px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+    footer a { color: var(--gold); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">
+        <img src="./assets/icon.png" alt="HushVault Icon" />
+        <span>HushVault</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#support">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="pill">100% On-Device Offline · Zero Cloud Uploads</div>
+      <h1>0-Nit Blackout Voice Recorder.<br><span class="gold-text">Offline AI Transcript &amp; Vault.</span></h1>
+      <p>
+        Record long meetings, university lectures, and private voice notes with a pitch-black OLED screen or locked in your pocket. Transcribe 100% on-device with zero internet, skip silent pauses automatically, and protect everything behind Face ID &amp; Dual Passcodes.
+      </p>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>0-Nit Blackout &amp; Pocket Rec</h3>
+        <p>True #000000 OLED screen-off recording and background lock-screen recording for 8+ hours with auto-save protection on calls or low storage.</p>
+      </div>
+      <div class="card">
+        <h3>100% Offline AI Transcript</h3>
+        <p>Uses Apple's on-device speech engine exclusively (cloud upload strictly disabled). Tap any timestamped paragraph to jump directly to that second.</p>
+      </div>
+      <div class="card">
+        <h3>Skip Silence &amp; Blind Markers</h3>
+        <p>Tap once in blackout mode to drop highlight bookmarks. During playback, automatically fast-skip dead silence at 2.4× speed to review hours in minutes.</p>
+      </div>
+      <div class="card">
+        <h3>Face ID Dual-Passcode Vault</h3>
+        <p>Every audio file and transcript stays isolated inside your local encrypted sandbox — never backed up to cloud servers, protected by Face ID + Master &amp; Decoy passcodes.</p>
+      </div>
+    </section>
+
+    <section id="support" class="support">
+      <div>
+        <h2>Need Help or Support?</h2>
+        <p>Default Vault Master Passcode is <strong>888888</strong> (Decoy: <strong>000000</strong>) — editable anytime inside Vault settings.<br>Questions, bug reports, or billing support: <a href="mailto:stealthstudio.support@gmail.com" style="color:var(--gold-hi);">stealthstudio.support@gmail.com</a></p>
+      </div>
+      <a class="btn" href="./privacy.html">Read Zero-Data Privacy Policy</a>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2026 Stealth Studio · HushVault for iOS</div>
+    <div style="margin-top:8px;">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a>
+      <a href="https://changchang-jiujiu.github.io/PocketCam4K/">Glimmer 4K</a>
+    </div>
+  </footer>
+</body>
+</html>
